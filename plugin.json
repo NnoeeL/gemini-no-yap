@@ -1,0 +1,18 @@
+{
+  "name": "gemini-no-yap",
+  "displayName": "Gemini No-Yap (Prompt Clarifier + Concise Accurate Mode)",
+  "version": "2.0.0",
+  "description": "Stop Gemini from guessing and yapping. 2 custom skills for the Gemini App: clarify vague prompts in 1-3 smart choices (prompt-clarifier) and deliver BLUF, zero-fluff, verified answers (concise-accurate-mode).",
+  "logo": "assets/logo.svg",
+  "author": {
+    "name": "Muhammad Farrel (Noel)",
+    "url": "https://nnoel.my.id"
+  },
+  "homepage": "https://nnoel.my.id",
+  "repository": "https://github.com/NnoeeL/gemini-no-yap",
+  "suggestedPrompts": [
+    "Clarify my rough project idea with 1-3 targeted questions and recommended defaults before building",
+    "Explain or debug this issue in Concise Accurate Mode (BLUF first sentence, zero fluff, verified facts)",
+    "Review my requirements, identify missing architectural decisions, and propose the cleanest minimal solution"
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "name": "gemini-no-yap",
+  "version": "2.0.0",
+  "description": "Stop Gemini from guessing and yapping. Custom Gemini App skills (prompt-clarifier & concise-accurate-mode) with one-command installer.",
+  "type": "module",
+  "bin": {
+    "gemini-no-yap": "./bin/cli.mjs"
+  },
+  "scripts": {
+    "test": "node ./bin/cli.mjs validate",
+    "validate": "node ./bin/cli.mjs validate",
+    "install:global": "node ./bin/cli.mjs install --mode=plugin",
+    "install:skills": "node ./bin/cli.mjs install --mode=skills",
+    "install:workspace": "node ./bin/cli.mjs install --mode=workspace",
+    "build:zips": "node ./bin/cli.mjs pack"
+  },
+  "keywords": [
+    "antigravity",
+    "gemini",
+    "gemini-app",
+    "gemini-cli",
+    "no-yapping",
+    "ai-skills",
+    "prompt-clarifier",
+    "concise-accurate-mode",
+    "agent-skills",
+    "bluf"
+  ],
+  "author": "Muhammad Farrel (Noel) <farrelch21@gmail.com> (https://nnoel.my.id)",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/NnoeeL/gemini-no-yap.git"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
